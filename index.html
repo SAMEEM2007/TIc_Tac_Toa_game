@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <h1>Tic Tac Toe</h1>
+    <p class="subtitle">Play. Think. Win.</p>
+
+    <select id="gameMode" onchange="changeMode()">
+        <option value="computer">Play Against Computer</option>
+        <option value="twoPlayer">Two Player Mode</option>
+    </select>
+
+    <div class="scoreboard">
+
+        <div class="score">
+            <h3 id="labelX">Player X</h3>
+            <p id="playerX">0</p>
+            <small>Points</small>
+        </div>
+
+        <div class="score">
+            <h3>Draws</h3>
+            <p id="drawScore">0</p>
+            <small>Rounds</small>
+        </div>
+
+        <div class="score">
+            <h3 id="labelO">Computer O</h3>
+            <p id="playerO">0</p>
+            <small>Points</small>
+        </div>
+
+    </div>
+
+    <div class="status" id="status">Your Turn (X)</div>
+
+    <div class="board">
+
+        <button class="cell" data-index="0"></button>
+        <button class="cell" data-index="1"></button>
+        <button class="cell" data-index="2"></button>
+
+        <button class="cell" data-index="3"></button>
+        <button class="cell" data-index="4"></button>
+        <button class="cell" data-index="5"></button>
+
+        <button class="cell" data-index="6"></button>
+        <button class="cell" data-index="7"></button>
+        <button class="cell" data-index="8"></button>
+
+    </div>
+
+    <div class="buttons">
+
+        <button class="action suggest-btn" onclick="suggestMove()">
+            Suggest Move
+        </button>
+
+        <button class="action restart-btn" onclick="restartGame()">
+            Restart Game
+        </button>
+
+        <button class="action reset-btn" onclick="resetScores()">
+            Reset Score
+        </button>
+
+        <button class="action clear-btn" onclick="clearSuggestion()">
+            Clear Suggestion
+        </button>
+
+    </div>
+
+    <div class="suggestion-box" id="suggestion">
+        Click Suggest Move to get a strategic hint.
+    </div>
+
+    <p class="footer">
+        Tic Tac Toe | HTML, CSS & JavaScript
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
